@@ -1,0 +1,5 @@
+hangboard-firmware 1
+version d698c68
+time 1798386158
+size 2822144
+sha256 341cf40ad91c2dc25e269c425a4c36c075c5e9b15f3b8e6a44a80dc975aa0970
